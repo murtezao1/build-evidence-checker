@@ -1,0 +1,58 @@
+{
+  "claim": {
+    "revision": "abababababababababababababababababababab",
+    "command": "make ci",
+    "artifact": "demo.tar",
+    "sha256": "4242424242424242424242424242424242424242424242424242424242424242",
+    "required": [
+      "compile",
+      "lint",
+      "unit",
+      "integration",
+      "package",
+      "smoke",
+      "docs",
+      "api",
+      "ui",
+      "audit"
+    ],
+    "tests": 3,
+    "run_id": 731,
+    "attempt_id": 2
+  },
+  "evidence": {
+    "revision": "abababababababababababababababababababab",
+    "command": "make ci",
+    "artifact": {
+      "name": "demo.tar",
+      "revision": "abababababababababababababababababababab",
+      "sha256": "4242424242424242424242424242424242424242424242424242424242424242",
+      "run_id": 731,
+      "attempt_id": 2
+    },
+    "exit": 0,
+    "checks": {
+      "run_id": 731,
+      "attempt_id": 2,
+      "data": {
+        "compile": "pass",
+        "lint": "pass",
+        "unit": "pass",
+        "integration": "pass",
+        "package": "pass",
+        "smoke": "pass",
+        "docs": "pass",
+        "api": "pass",
+        "ui": "pass",
+        "audit": "pass"
+      }
+    },
+    "junit": {
+      "run_id": 731,
+      "attempt_id": 2,
+      "data": "<testsuite tests=\"2\" failures=\"0\" errors=\"0\" skipped=\"0\"><testcase name=\"open\"/><testcase name=\"close\"/></testsuite>"
+    },
+    "run_id": 731,
+    "attempt_id": 2
+  }
+}

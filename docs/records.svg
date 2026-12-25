@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img"><title>Build Evidence Checker</title><rect width="960" height="360" fill="#101329"/><g font-family="Arial, sans-serif" font-weight="700"><text x="42" y="62" fill="#ffe071" font-size="32" text-anchor="start">CODEX   /   BUILD REVIEW</text><text x="38" y="152" fill="#fff5de" font-size="81" text-anchor="start">Build</text><text x="38" y="233" fill="#fff5de" font-size="81" text-anchor="start">Evidence</text><text x="38" y="314" fill="#89f5db" font-size="81" text-anchor="start">Checker</text><g transform="translate(750 235)">
+ <path d="M-160 0L0 -78 160 0V19L0 97 -160 19Z" fill="#202943" stroke="#89f5db" stroke-width="2"/>
+ <path d="M-160 0L0 78 160 0 0 -78Z" fill="#164752" stroke="#89f5db" stroke-width="3"/>
+ <path d="M0 78V97M-145 15l29 14M125 26l19 -9" stroke="#89f5db" stroke-width="5"/>
+ </g><g transform="translate(750 168)">
+ <path d="M-160 0L0 -78 160 0V19L0 97 -160 19Z" fill="#202943" stroke="#ff9575" stroke-width="2"/>
+ <path d="M-160 0L0 78 160 0 0 -78Z" fill="#803f43" stroke="#ff9575" stroke-width="3"/>
+ <path d="M0 78V97M-145 15l29 14M125 26l19 -9" stroke="#ff9575" stroke-width="5"/>
+ </g><g transform="translate(750 101)">
+ <path d="M-160 0L0 -78 160 0V19L0 97 -160 19Z" fill="#202943" stroke="#89f5db" stroke-width="2"/>
+ <path d="M-160 0L0 78 160 0 0 -78Z" fill="#1d555f" stroke="#89f5db" stroke-width="3"/>
+ <path d="M0 78V97M-145 15l29 14M125 26l19 -9" stroke="#89f5db" stroke-width="5"/>
+ </g><g transform="translate(750 101) matrix(1 .49 -1 .49 0 0)" fill="#89f5db"><path d="M-46 -46h92v14h-92zM-46 -6h92v14h-92zM-46 34h55v14h-55z"/></g><circle cx="868" cy="200" r="34" fill="#101329" stroke="#ff9575" stroke-width="4"/><path d="M855 187l26 26m0 -26l-26 26" stroke="#ff9575" stroke-width="8"/></g></svg>
